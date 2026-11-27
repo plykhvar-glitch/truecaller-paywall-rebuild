@@ -1,0 +1,20 @@
+{
+  "scope": "paywall",
+  "flows": [
+    { "channel": "Meta", "headline": "Know who’s calling before you pick up", "paywall_opens_on": "Yearly", "note": "1 month free" },
+    { "channel": "YouTube", "headline": "Scam calls get named before they reach your family", "paywall_opens_on": "Family yearly", "note": "1 month free" },
+    { "channel": "Apple Ads", "term": "reverse lookup", "headline": "Look up any number, as often as you need", "paywall_opens_on": "Yearly", "note": "1 month free" }
+  ],
+  "today": { "text": "Every install opens the same Premium tab: “Identifies everything” and 3,99 € a month, then three more cards to swipe", "source": "audit_frames" },
+  "prices": { "yearly": "25,90 €", "monthly": "3,99 €", "trial": "1 month", "source": "Premium tab in the recording; App Store in-app purchases (Germany)" },
+  "asks": [],
+  "paywall": { "headline": "Identifies everything", "uses_answers": false },
+  "rebuild": "Premium opens on what the ad promised: a named caller, a scam stopped on Dad’s phone, a number looked up",
+  "ideas": [
+    { "n": 1, "title": "Open Premium on the promise of their ad", "screen": "Premium", "outcome": "CR +15–20%" },
+    { "n": 2, "title": "Lead with the free month, not the monthly offer", "screen": "Plans", "outcome": "CR +5–15%" },
+    { "n": 3, "title": "Show what Free doesn’t do, above the plans", "screen": "Premium", "outcome": "CR +10–20%" },
+    { "n": 4, "title": "Put your proof by the button", "screen": "Plans", "outcome": "CR +5–10%" },
+    { "n": 5, "title": "Price the year by the month, for one or the whole family", "screen": "Plans", "outcome": "CR +5–15%" }
+  ]
+}
